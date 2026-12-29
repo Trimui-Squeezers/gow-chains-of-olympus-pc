@@ -108,6 +108,10 @@ const GameProfile &game() {
         // a second at the title menu). At most one flip a vblank.
         .frame_vblanks = 1,
         .flips_wait_for_vblank = true,
+        // As in Ghost of Sparta: with catch-up the game keeps its speed at any
+        // frame rate, so Limit to 30 fps can hold each frame to two vblanks.
+        // Not yet checked here that this game steps its world the same way.
+        .half_rate_holds_flips = true,
         // As in Ghost of Sparta: the shown frame is not copied back into VRAM
         // every flip. Not yet checked here that nothing reads it back with the
         // CPU; if the pause screen shows garbage, remove this line.

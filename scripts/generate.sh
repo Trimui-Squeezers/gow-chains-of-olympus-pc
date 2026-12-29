@@ -46,6 +46,7 @@ mkdir -p "$analysis_dir" "$repo_dir/generated"
 # before dispatching (docs/PERFORMANCE.md); OLYMPUS_DENSE_ENTRIES=1 generates
 # the old way, an entry at every word.
 sparse="--sparse-entries --return-hints"
+[[ "${OLYMPUS_FUNCTION_COPIES:-1}" == 1 ]] && sparse+=" --function-copies"
 [[ "${OLYMPUS_DENSE_ENTRIES:-0}" == 1 ]] && sparse=
 "$build_dir/portablekit/psp_recomp" "$elf" --auto "$repo_dir/generated" ${sparse}
 

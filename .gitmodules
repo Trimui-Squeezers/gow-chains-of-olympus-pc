@@ -1,4 +1,4 @@
 [submodule "portablekit"]
 	path = portablekit
-	url = https://github.com/arnaldolima1/PortableKit.git
-	branch = sparta
+	url = https://github.com/Trimui-Squeezers/portablekit-a133p.git
+	branch = main
