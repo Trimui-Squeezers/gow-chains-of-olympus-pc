@@ -25,6 +25,12 @@ Olympus is a native port made by **static recompilation**: the game's PSP code i
 > [!IMPORTANT]
 > **No game data is included.** You need your own copy of the game: the **European release, `UCES-00842`** (1.00), as an uncompressed `.iso` of your own UMD. Nobody here can give you a copy or tell you where to get one. Olympus is not affiliated with Sony Interactive Entertainment, Santa Monica Studio or Ready At Dawn.
 
+## TrimUI Smart Pro (aarch64)
+
+This fork adds an aarch64 Linux build for the TrimUI Smart Pro (PowerVR GE8300), on [portablekit-a133p](https://github.com/Trimui-Squeezers/portablekit-a133p). About 35 fps in the first fight on [Squeezers OS](https://github.com/Trimui-Squeezers/trimui-a133-mainline-port). Only the opening has been played.
+
+There is no download of it, as the finished program contains the game's own code, translated. Clone with `--recurse-submodules`, run `scripts/generate.sh` with your own disc image, then `scripts/build_portmaster.sh`. Everything below is about the original project and its downloads.
+
 ## Download and play
 
 Get the latest build from the [**releases page**](https://github.com/arnaldolima1/gow-chains-of-olympus-pc/releases). On every platform the first start asks for your `.iso`, checks it, and from then on goes straight to the game.
