@@ -122,6 +122,8 @@ const GameProfile &game() {
         // A European console: English, confirm on cross.
         .system_language = 1u,
         .confirm_button = 1u,
+        // As in Ghost of Sparta, which is mixed loud: a new player starts at 30%.
+        .default_volume = 30u,
 
         .launcher = &kLauncher,
     };
